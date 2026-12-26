@@ -6,6 +6,8 @@ import { HelmetProvider } from 'react-helmet-async';
 import ErrorBoundary from "@/components/ErrorBoundary";
 import { ThemeProvider } from "@/contexts/ThemeContext";
 import { Advertising } from "@/components/ExternalServices";
+import ItineraryPage from "@/pages/ItineraryPage";
+import { ITINERARY_PATH } from "@/lib/site";
 import SafetyPage from "@/pages/SafetyPage";
 import Home from "@/pages/Home";
 import PhotosPage from "@/pages/PhotosPage";
@@ -51,6 +53,7 @@ function AppRouter() {
     <Router hook={useLanguageAwareLocation}>
       <Switch>
         <Route path="/acces-securite-falaise-daval" component={SafetyPage} />
+        <Route path={ITINERARY_PATH} component={ItineraryPage} />
         <Route path="/photos" component={PhotosPage} />
         <Route path="/sentier-panoramique-falaise-daval" component={SentierPage} />
         <Route path="/falaise-damont-ou-daval" component={AmontAvalPage} />

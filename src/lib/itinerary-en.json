@@ -1,0 +1,197 @@
+{
+  "label": "Map and routes",
+  "title": "Falaise d’Aval map: 5 routes from Étretat",
+  "heading": "Five routes around Étretat from the Falaise d’Aval",
+  "description": "Pick your route from the Falaise d’Aval: five outings around Étretat and Antifer, with a map, walking times and access tips. Plan your visit.",
+  "intro": "Start at the western, Aval end of the promenade. You can see the Porte d’Aval and the Needle from down here before choosing between village heritage, the Antifer valley, cliff-top views on the GR® 21, a family outing or two Pays de Caux villages. The times include stops and any return leg. Choose one main outing for each half day.",
+  "map": "Map of the five routes",
+  "mapAlt": "Route diagram with Aval and Antifer to the southwest, Étretat inland from the bay, Amont to the northeast and Bruneval to the south.",
+  "walk": "On foot",
+  "road": "Road transfer",
+  "caption": "Schematic map · north at the top · routes and distances simplified. Travel by road to Le Tilleul and Bruneval.",
+  "sea": "English Channel",
+  "north": "N",
+  "bay": "Étretat",
+  "planning": "Before you go",
+  "questions": "Frequently asked questions",
+  "sources": "Access, hours and tickets",
+  "trail": "Aval panoramic trail",
+  "safety": "Access and safety",
+  "compare": "Compare Aval and Amont",
+  "options": "Choose a route",
+  "plan": "Practical tips",
+  "routes": [
+    {
+      "name": "Heritage and literature",
+      "duration": "1 hr 30 to 2 hr 30 · walk · Aval to Place Lemonnier",
+      "intro": "See the village through its covered market, Maurice Leblanc’s home and the parish church. Time the visit around the opening hours of the Clos Lupin.",
+      "tip": "If the Clos is closed, see the market and the buildings, then return through the centre. Check the official hours before making a special trip for the museum.",
+      "stops": [
+        [
+          "West end of the Aval promenade",
+          "Start · 10–15 min · morning",
+          "Look across to the Porte d’Aval arch and the Needle from the free public promenade."
+        ],
+        [
+          "Old Market Hall",
+          "8–12 min walk · 15–20 min · morning",
+          "Walk through the centre to Place du Maréchal-Foch. See the timber framework from the square or browse the shops when open. The square is free."
+        ],
+        [
+          "Clos Lupin",
+          "5–8 min walk · 40–55 min · at opening",
+          "Find Maurice Leblanc’s home at 15 Rue Guy-de-Maupassant. The indoor storytelling exhibition is ticketed. Check hours for your date."
+        ],
+        [
+          "Church of Notre-Dame-de-l’Assomption",
+          "5–10 min walk · 10–15 min · daylight",
+          "See the Romanesque exterior from Place Monseigneur-Lemonnier. The visitor office reports a temporary closure of the interior. The exterior is free to view."
+        ]
+      ]
+    },
+    {
+      "name": "Nature at Antifer",
+      "duration": "2 to 2 hr 45 · drive and return walk · Aval to Le Tilleul",
+      "intro": "See how the Pays de Caux plateau opens into a protected coastal valley. After the Aval viewpoint, retrieve your car, drive to the Conservatoire car park in Le Tilleul and follow the marked valley access.",
+      "tip": "Start in the morning and allow time to climb back up the same way before dark. The walk is free and needs no booking. Use the official trail map for a longer loop and skip any closed GR® 21 connection.",
+      "stops": [
+        [
+          "Conservatoire car park, Le Tilleul",
+          "10–15 min drive from central Étretat off peak · 5–10 min · morning",
+          "Find the trail sign and the road down into the valley. The walking route starts here and is free."
+        ],
+        [
+          "Valley woodland edge and meadows",
+          "10–20 min walk · 15–25 min · morning",
+          "Follow the main route down through woodland edges and open ground. Watch from the path and respect fences. Free access."
+        ],
+        [
+          "Lower Antifer valley",
+          "10–20 min walk · 15–20 min · daylight",
+          "Stop on the path where the valley opens towards the sea. Take in the shape of the valley and retrace your steps. Free access subject to signs."
+        ]
+      ]
+    },
+    {
+      "name": "Cliffs and viewpoints",
+      "duration": "2–3 hr · out-and-back walk · Aval to the Courtine sector",
+      "intro": "For walkers comfortable on uneven ground. The open sections of the GR® 21 run southwest and let you see Porte d’Aval and Manneporte from changing angles.",
+      "tip": "After rain or in strong wind, use the promenade or the heritage walk. Turn back at a closure sign or where you can no longer follow an authorised line away from the edge. Free and no booking.",
+      "stops": [
+        [
+          "Upper Aval trail",
+          "15–25 min climb from the promenade · 10–15 min · dry weather",
+          "Use the authorised ascent for views of the arch and Needle. Stay on the marked route and at least 5 m back from the break in the slope. Free when open."
+        ],
+        [
+          "Manneporte sector",
+          "20–30 min walk · 10–15 min · dry weather",
+          "See the large arch from the upper path and look back to the Needle. Free when open."
+        ],
+        [
+          "Pointe de la Courtine sector",
+          "15–25 min walk · 10–15 min · good visibility",
+          "Look towards Antifer valley from an authorised section. Turn around here and return on the upper path, leaving extra time for the descent. Free when open."
+        ]
+      ]
+    },
+    {
+      "name": "Family outing",
+      "duration": "2–3 hr · walk · Aval to Amont with return to town",
+      "intro": "Begin with an easy view from below, then head uphill for garden sculptures. Save the main climb for Amont and shorten the visit to suit your children.",
+      "tip": "The gardens sell tickets directly. Buy ahead if the visit anchors your schedule. With a pushchair take Avenue Damilaville and check conditions inside the gardens. In high winds, stick to the lower promenade when it is open.",
+      "stops": [
+        [
+          "West end of the Aval promenade",
+          "Start · 15–25 min · morning",
+          "Spot the arch and the Needle together from the upper walkway of the seafront promenade. Free stop."
+        ],
+        [
+          "Étretat Gardens",
+          "25–40 min walk via town and Damilaville · 60–75 min · at opening",
+          "Topiary and sculptures give the climb a purpose. Paid entry on dates listed by the operator."
+        ],
+        [
+          "Notre-Dame-de-la-Garde Chapel",
+          "2–5 min walk · 10–15 min · good visibility",
+          "The chapel interior is closed. Visit the outside for free from open areas, then return down Avenue Damilaville."
+        ]
+      ]
+    },
+    {
+      "name": "Pays de Caux villages",
+      "duration": "1 hr 45 to 2 hr 30 · drive and short walks · Aval to Bruneval",
+      "intro": "Pair the Aval panorama with two quiet stops south of Étretat, an old seat of justice and a wartime memorial. The time includes the return to Étretat.",
+      "tip": "Get underway before midday traffic. The two village stops are free. Contact the memorial association for a guided visit or follow the open-air displays independently.",
+      "stops": [
+        [
+          "West end of the Aval promenade",
+          "Start · 10–15 min · morning",
+          "View the cliffs for free from the promenade, then collect your car via the centre."
+        ],
+        [
+          "Banc de la Justice, Le Tilleul",
+          "10–15 min drive from central Étretat · 15–20 min · daylight",
+          "Use a designated village parking space. See the old stone seats under the tree from the public area. Free access."
+        ],
+        [
+          "Bruneval Memorial",
+          "10–20 min drive · 25–40 min · daylight",
+          "Continue south to the hamlet of Bruneval. The outdoor displays recount Operation Biting in 1942 and are free to visit independently."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    [
+      "Choose the time",
+      "In July and August, arrive in the morning for parking and the gardens. In spring or autumn pick a dry window and allow time before dark. After rain or in strong wind, choose the town walk over the plateau."
+    ],
+    [
+      "Plan tickets",
+      "Check the Clos Lupin and garden hours before you arrange transport. Buy garden tickets before leaving if the timing matters. Allow time to catch the last bus back."
+    ],
+    [
+      "Documents and backups",
+      "Check the entry rules for France for your nationality. Download tickets, bus times, maps and insurance details. Keep a separate copy of key documents."
+    ],
+    [
+      "Getting here and paying",
+      "Check Nomad bus 509 from Le Havre or Fécamp. From Paris compare train and coach connections via Le Havre or Bréauté-Beuzeville. Carry a bank card, some euros, an offline map and a type E/F plug adapter if needed."
+    ],
+    [
+      "Local rules",
+      "Follow signs and stay at least 5 m back from the edges on the affected plateaus. Caves, tunnels and cliff bases covered by the local restrictions remain closed at low tide. Respect services and memorials. Tipping is optional. Call 112 in an emergency."
+    ]
+  ],
+  "faq": [
+    [
+      "What can I see at Aval in an hour?",
+      "Start at the west end of the promenade for the arch and Needle. In calm weather, make a short ascent and return along the same marked route if open."
+    ],
+    [
+      "Which routes work without a car?",
+      "The heritage, cliffs and family routes start on foot in Étretat. For Antifer or Bruneval, confirm both legs before relying on a bus."
+    ],
+    [
+      "Can I pass beneath the cliffs at low tide?",
+      "The municipal closures still apply at low tide. The three cliff viewpoints are approached from authorised upper paths."
+    ],
+    [
+      "Which route works with a pushchair?",
+      "The Aval end of the promenade is the easiest start. Use Avenue Damilaville to reach the gardens and check the conditions inside before visiting."
+    ]
+  ],
+  "sourceLabels": [
+    "Cliffs and access rules",
+    "Getting to Étretat",
+    "Clos Lupin hours",
+    "Church access",
+    "Official Antifer trail",
+    "Official garden tickets",
+    "Chapel access",
+    "Le Tilleul walks and places",
+    "Bruneval Memorial",
+    "Market Hall at Place du Maréchal-Foch"
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "label": "Carte et itinéraires",
+  "title": "Falaise d’Aval : carte et 5 itinéraires depuis Étretat",
+  "heading": "Depuis la Falaise d’Aval : 5 itinéraires autour d’Étretat",
+  "description": "Choisissez votre itinéraire depuis la Falaise d’Aval : cinq parcours d’Étretat à Antifer, avec carte, temps de marche et accès. Préparez votre sortie.",
+  "intro": "Commencez au bout ouest de la digue, côté Aval. Vous verrez la Porte d’Aval et l’Aiguille dès le bas, puis pourrez choisir entre le village, la valleuse d’Antifer, les panoramas du GR® 21, une visite avec enfants ou les villages cauchois. Les temps ci-dessous incluent les arrêts et, selon le parcours, le retour. Gardez une seule grande sortie pour votre demi-journée.",
+  "map": "Carte des cinq itinéraires",
+  "mapAlt": "Schéma des itinéraires : Aval et Antifer au sud-ouest, le village à l’intérieur de la baie, Amont au nord-est et Bruneval au sud.",
+  "walk": "À pied",
+  "road": "Liaison par la route",
+  "caption": "Carte schématique · nord en haut · distances et tracés simplifiés. Les liaisons vers Le Tilleul et Bruneval se font par la route.",
+  "sea": "Manche",
+  "north": "N",
+  "bay": "Étretat",
+  "planning": "Préparer la sortie",
+  "questions": "Questions fréquentes",
+  "sources": "Accès, horaires et billets",
+  "trail": "Sentier panoramique d’Aval",
+  "safety": "Accès et sécurité",
+  "compare": "Comparer Aval et Amont",
+  "options": "Choisir un itinéraire",
+  "plan": "Sur le terrain",
+  "routes": [
+    {
+      "name": "Patrimoine et littérature",
+      "duration": "1 h 30 à 2 h 30 · à pied · Aval → centre / place Lemonnier",
+      "intro": "Pour lire le paysage à travers les halles, la maison de Maurice Leblanc et l’église du village. Faites coïncider cette boucle urbaine avec l’ouverture du Clos Lupin.",
+      "tip": "Si le Clos est fermé, gardez les halles et les façades, puis revenez par les rues du centre. Consultez les horaires officiels avant de faire le déplacement pour le musée.",
+      "stops": [
+        [
+          "Bout ouest de la digue, côté Aval",
+          "Départ · 10–15 min · matin",
+          "Premier regard sur la Porte d’Aval et l’Aiguille depuis la promenade gratuite."
+        ],
+        [
+          "Halles du Vieux Marché",
+          "À pied 8–12 min · 15–20 min · matin",
+          "Gagnez la place du Maréchal-Foch par les rues du centre. Regardez les pans de bois depuis la place, et entrez en boutique selon les horaires. Accès libre à la place."
+        ],
+        [
+          "Clos Lupin",
+          "À pied 5–8 min · 40–55 min · à l’ouverture",
+          "Au 15 rue Guy-de-Maupassant, la maison de Maurice Leblanc propose un parcours scénographique payant. Vérifiez les horaires de la date choisie."
+        ],
+        [
+          "Église Notre-Dame-de-l’Assomption",
+          "À pied 5–10 min · 10–15 min · en journée",
+          "Passez par la place Monseigneur-Lemonnier pour la façade romane. L’office de tourisme signale une fermeture temporaire de l’intérieur. Extérieur libre."
+        ]
+      ]
+    },
+    {
+      "name": "Nature à Antifer",
+      "duration": "2 h à 2 h 45 · route puis marche aller-retour · Aval → Le Tilleul",
+      "intro": "Pour observer le passage du plateau cauchois à une valleuse protégée. Après le point de vue d’Aval, reprenez votre véhicule, gagnez le parking du Conservatoire au Tilleul et suivez l’accès balisé à la valleuse.",
+      "tip": "Partez le matin. Comptez la remontée sur le même chemin et remontez avant la nuit. La sortie se fait librement et sans réservation. Utilisez la carte officielle pour choisir une boucle plus longue et renoncez à la liaison par le GR® 21 si elle est fermée.",
+      "stops": [
+        [
+          "Parking du Conservatoire, Le Tilleul",
+          "10–15 min de route depuis le centre hors affluence · 5–10 min · matin",
+          "Repérez le panneau de départ et le chemin vers la valleuse. Départ de promenade en accès libre."
+        ],
+        [
+          "Lisières et prairies de la valleuse",
+          "À pied 10–20 min · 15–25 min · matin",
+          "Depuis le parking, descendez par le chemin principal à travers les lisières et les espaces ouverts. Observez depuis le chemin, sans franchir les clôtures. Accès libre."
+        ],
+        [
+          "Bas de la valleuse d’Antifer",
+          "À pied 10–20 min · 15–20 min · en journée",
+          "Arrêtez-vous sur le chemin à l’ouverture de la vallée vers la mer. Admirez l’encaissement puis remontez par le même itinéraire. Accès libre, sous réserve du balisage."
+        ]
+      ]
+    },
+    {
+      "name": "Falaises et panoramas",
+      "duration": "2 h à 3 h · à pied aller-retour · Aval → secteur de la Courtine",
+      "intro": "Pour les marcheurs à l’aise sur terrain irrégulier. Par le GR® 21 ouvert, les points de vue se succèdent vers le sud-ouest et permettent de comparer la Porte d’Aval et la Manneporte de plusieurs angles.",
+      "tip": "Après la pluie ou par vent fort, choisissez la digue ou la route patrimoine. Faites demi-tour au premier panneau de fermeture ou dès que le cheminement distant du bord devient impossible. Sortie libre, sans réservation.",
+      "stops": [
+        [
+          "Sentier haut d’Aval",
+          "Montée 15–25 min depuis la digue · 10–15 min · temps sec",
+          "Montez par l’accès autorisé pour voir le profil de l’arche et l’Aiguille. Restez sur le balisage et à au moins 5 m de la rupture de pente. Accès libre quand le passage est ouvert."
+        ],
+        [
+          "Secteur de la Manneporte",
+          "À pied 20–30 min · 10–15 min · temps sec",
+          "Observez la grande arche depuis le chemin haut. Les vues en arrière vers l’Aiguille justifient une pause. Accès libre si ouvert."
+        ],
+        [
+          "Secteur de la pointe de la Courtine",
+          "À pied 15–25 min · 10–15 min · bonne visibilité",
+          "Regardez vers la valleuse d’Antifer depuis les portions autorisées du GR® 21. Rebroussez chemin ici par le haut, en gardant une marge pour la descente. Accès libre si ouvert."
+        ]
+      ]
+    },
+    {
+      "name": "En famille",
+      "duration": "2 h à 3 h · à pied · Aval → Amont avec retour en ville",
+      "intro": "Pour associer une première vue sans montée à une visite de jardin. Réservez l’effort principal pour Amont et raccourcissez le parcours selon l’énergie des enfants.",
+      "tip": "Les jardins proposent une billetterie officielle. Achetez à l’avance si cette visite fixe votre horaire. Avec une poussette, empruntez l’avenue Damilaville, puis vérifiez les conditions en vigueur à l’intérieur des jardins. Par grand vent, faites seulement la promenade basse quand elle est ouverte.",
+      "stops": [
+        [
+          "Bout ouest de la digue, côté Aval",
+          "Départ · 15–25 min · matin",
+          "Cherchez ensemble l’arche et l’Aiguille depuis le cheminement haut de la digue. Arrêt gratuit sur le front de mer."
+        ],
+        [
+          "Jardins d’Étretat",
+          "À pied 25–40 min par le centre et Damilaville · 60–75 min · ouverture",
+          "Les topiaires et les sculptures donnent un but à la montée. Entrée payante selon le calendrier de l’opérateur."
+        ],
+        [
+          "Chapelle Notre-Dame-de-la-Garde",
+          "À pied 2–5 min · 10–15 min · bonne visibilité",
+          "La chapelle est fermée au public. Prévoyez une courte halte extérieure gratuite dans les zones ouvertes, puis redescendez par Damilaville."
+        ]
+      ]
+    },
+    {
+      "name": "Villages du pays de Caux",
+      "duration": "1 h 45 à 2 h 30 · voiture et courtes marches · Aval → Bruneval",
+      "intro": "Pour prolonger le panorama d’Aval par deux arrêts calmes au sud d’Étretat, autour d’un ancien lieu de justice et d’un mémorial. Comptez le retour vers Étretat dans la durée.",
+      "tip": "Prévoyez votre départ avant la circulation du milieu de journée. Les deux arrêts de village sont libres. Pour une visite accompagnée du mémorial, adressez-vous à l’association. Le circuit se fait aussi en autonomie.",
+      "stops": [
+        [
+          "Bout ouest de la digue, côté Aval",
+          "Départ · 10–15 min · matin",
+          "Observez les falaises depuis la digue et rejoignez ensuite votre stationnement par le centre. La promenade est libre."
+        ],
+        [
+          "Banc de la Justice, Le Tilleul",
+          "10–15 min de route depuis le centre · 15–20 min · en journée",
+          "Garez-vous dans un emplacement autorisé du village. Découvrez les bancs de pierre sous leur arbre depuis l’espace public. Accès libre."
+        ],
+        [
+          "Mémorial de Bruneval",
+          "10–20 min de route · 25–40 min · en journée",
+          "Continuez au sud vers le hameau de Bruneval. Le parcours extérieur retrace l’opération Biting de 1942 et se visite librement et gratuitement."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    [
+      "Choisir le moment",
+      "En juillet et août, privilégiez le matin pour les stationnements et les jardins. Au printemps et à l’automne, visez une fenêtre sèche et gardez une marge avant la nuit. Après une pluie ou par fortes rafales, faites le parcours urbain plutôt que le plateau."
+    ],
+    [
+      "Préparer les réservations",
+      "Consultez les horaires du Clos Lupin et du jardin avant de caler votre transport. Réservez le jardin avant votre départ si le créneau est important. Prévoyez du temps pour le dernier bus de retour."
+    ],
+    [
+      "Papiers et sauvegardes",
+      "Vérifiez les conditions d’entrée en France selon votre nationalité. Téléchargez vos billets, horaires, plan et assurance. Gardez une copie de vos documents séparément."
+    ],
+    [
+      "Arriver et payer",
+      "Depuis Le Havre ou Fécamp, vérifiez le car Nomad 509. Depuis Paris, comparez les correspondances train-car via Le Havre ou Bréauté-Beuzeville. Gardez carte bancaire, quelques euros, plan hors ligne et adaptateur E/F si nécessaire."
+    ],
+    [
+      "Consignes locales",
+      "Suivez les panneaux et restez à au moins 5 m du rebord sur les plateaux concernés. Les grottes, tunnels et pieds de falaise soumis à l’arrêté restent interdits même à marée basse. Respectez les offices et les lieux de mémoire. Le pourboire est facultatif. En cas d’urgence, appelez le 112."
+    ]
+  ],
+  "faq": [
+    [
+      "Que voir à Aval en une heure ?",
+      "Partez du bout ouest de la digue et cadrez l’arche et l’Aiguille. Par temps calme, faites une courte montée et revenez par le même chemin balisé s’il est ouvert."
+    ],
+    [
+      "Quels parcours faire sans voiture ?",
+      "Les parcours patrimoine, falaise et famille partent d’Étretat à pied. Pour Antifer ou Bruneval, confirmez l’aller et le retour avant de compter sur un bus."
+    ],
+    [
+      "La marée basse ouvre-t-elle le passage sous les falaises ?",
+      "Les interdictions municipales restent en vigueur à marée basse. Les trois points de vue de la route littorale s’observent depuis le sentier haut autorisé."
+    ],
+    [
+      "Quel circuit choisir avec une poussette ?",
+      "La digue côté Aval est le départ le plus simple. Pour atteindre les jardins, choisissez l’avenue Damilaville et vérifiez les conditions de visite à l’intérieur du site."
+    ]
+  ],
+  "sourceLabels": [
+    "Règles d’accès et falaises",
+    "Venir à Étretat",
+    "Clos Lupin · horaires",
+    "Église · état d’ouverture",
+    "Circuit officiel d’Antifer",
+    "Jardins · billetterie officielle",
+    "Chapelle · accès",
+    "Le Tilleul · lieux et promenades",
+    "Mémorial de Bruneval",
+    "Halles · place du Maréchal-Foch"
+  ]
+}

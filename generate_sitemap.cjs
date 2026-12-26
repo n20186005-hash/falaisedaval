@@ -7,6 +7,7 @@ const baseUrl = 'https://www.falaisedaval.com';
 const pages = [
   '',
   '/photos',
+  '/carte-itineraires-falaise-daval',
   '/sentier-panoramique-falaise-daval',
   '/falaise-damont-ou-daval',
   '/acces-securite-falaise-daval',

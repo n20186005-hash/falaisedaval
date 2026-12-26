@@ -1,0 +1,197 @@
+{
+  "label": "Karte und Routen",
+  "title": "Falaise d’Aval in Étretat: Karte mit 5 Routen",
+  "heading": "Ab der Falaise d’Aval: fünf Routen rund um Étretat",
+  "description": "Entdecken Sie fünf Routen ab der Falaise d’Aval mit Karte, Gehzeiten und Tipps zu Anfahrt und Zugang. Planen Sie Ihren Ausflug nach Étretat.",
+  "intro": "Starten Sie am westlichen Ende der Uferpromenade auf der Aval-Seite. Von hier sehen Sie das Felsentor und die Felsnadel. Wählen Sie danach zwischen Dorfgeschichte, dem Antifer-Tal, den Aussichtspunkten am GR® 21, einem Familienausflug und zwei Orten im Pays de Caux. Die Zeiten enthalten Pausen und gegebenenfalls den Rückweg. Eine größere Runde reicht für einen halben Tag.",
+  "map": "Karte der fünf Routen",
+  "mapAlt": "Schematische Karte mit Aval und Antifer im Südwesten, Étretat im Hinterland der Bucht, Amont im Nordosten und Bruneval im Süden.",
+  "walk": "Zu Fuß",
+  "road": "Verbindung über die Straße",
+  "caption": "Schematische Karte · Norden oben · vereinfachte Wege und Entfernungen. Le Tilleul und Bruneval erreichen Sie über die Straße.",
+  "sea": "Ärmelkanal",
+  "north": "N",
+  "bay": "Étretat",
+  "planning": "Ausflug vorbereiten",
+  "questions": "Häufige Fragen",
+  "sources": "Zugang, Öffnungszeiten und Tickets",
+  "trail": "Panoramaweg an der Falaise d’Aval",
+  "safety": "Zugang und Sicherheit",
+  "compare": "Aval und Amont im Vergleich",
+  "options": "Eine Route wählen",
+  "plan": "Praktische Hinweise",
+  "routes": [
+    {
+      "name": "Ortsgeschichte und Literatur",
+      "duration": "1 Std. 30 bis 2 Std. 30 · zu Fuß · Aval bis Place Lemonnier",
+      "intro": "Die alten Markthallen, das Haus von Maurice Leblanc und die Kirche erzählen die Geschichte des Ortes. Richten Sie die Runde nach den Öffnungszeiten des Clos Lupin aus.",
+      "tip": "Wenn der Clos geschlossen ist, bleiben Ihnen der Markt und die Fassaden. Von dort geht es durch den Ortskern zurück. Prüfen Sie die Öffnungszeiten, bevor Sie eigens für das Museum anreisen.",
+      "stops": [
+        [
+          "Westende der Uferpromenade an der Aval-Seite",
+          "Start · 10–15 Min. · morgens",
+          "Von der frei zugänglichen Promenade sehen Sie das Felsentor Porte d’Aval und die Felsnadel."
+        ],
+        [
+          "Alte Markthalle",
+          "8–12 Min. zu Fuß · 15–20 Min. · morgens",
+          "Gehen Sie durch den Ortskern zum Place du Maréchal-Foch. Das Fachwerk lässt sich vom frei zugänglichen Platz betrachten. Die Geschäfte haben eigene Öffnungszeiten."
+        ],
+        [
+          "Clos Lupin",
+          "5–8 Min. zu Fuß · 40–55 Min. · zur Öffnung",
+          "Im Haus von Maurice Leblanc an der Rue Guy-de-Maupassant 15 erwartet Sie eine inszenierte Ausstellung. Der Eintritt kostet Geld. Prüfen Sie die Öffnungszeiten für Ihren Besuchstag."
+        ],
+        [
+          "Kirche Notre-Dame-de-l’Assomption",
+          "5–10 Min. zu Fuß · 10–15 Min. · bei Tageslicht",
+          "Am Place Monseigneur-Lemonnier sehen Sie die romanische Fassade. Das Tourismusbüro meldet eine vorübergehende Schließung des Innenraums. Die Außenansicht ist frei zugänglich."
+        ]
+      ]
+    },
+    {
+      "name": "Natur im Antifer-Tal",
+      "duration": "2 bis 2 Std. 45 · Auto und Hin- und Rückweg zu Fuß · Aval bis Le Tilleul",
+      "intro": "Hier geht die Hochfläche des Pays de Caux in ein geschütztes Küstental über. Kehren Sie nach dem Aussichtsstopp in Aval zum Auto zurück, fahren Sie zum Parkplatz des Conservatoire in Le Tilleul und folgen Sie der Beschilderung ins Tal.",
+      "tip": "Starten Sie morgens und planen Sie Zeit für den Rückweg bergauf vor Einbruch der Dunkelheit ein. Der Spaziergang ist kostenlos und braucht keine Reservierung. Für eine längere Runde nutzen Sie die offizielle Wanderkarte. Beachten Sie Sperrungen am GR® 21.",
+      "stops": [
+        [
+          "Parkplatz des Conservatoire in Le Tilleul",
+          "10–15 Min. Fahrt ab Ortsmitte außerhalb der Stoßzeiten · 5–10 Min. · morgens",
+          "An der Wandertafel sehen Sie den Weg ins Tal. Der Zugang zum Wanderweg ist frei."
+        ],
+        [
+          "Waldränder und Wiesen im Tal",
+          "10–20 Min. zu Fuß · 15–25 Min. · morgens",
+          "Folgen Sie der Hauptstrecke an Waldrändern und Wiesen entlang. Beobachten Sie die Natur vom Weg aus und respektieren Sie Zäune. Der Zugang ist frei."
+        ],
+        [
+          "Unteres Antifer-Tal",
+          "10–20 Min. zu Fuß · 15–20 Min. · bei Tageslicht",
+          "Halten Sie auf dem Weg an, wo sich das Tal zum Meer öffnet. Schauen Sie auf die Talflanken und gehen Sie auf demselben Weg zurück. Beachten Sie die Beschilderung."
+        ]
+      ]
+    },
+    {
+      "name": "Steilküste und Aussichtspunkte",
+      "duration": "2–3 Std. · zu Fuß hin und zurück · Aval bis zum Bereich der Courtine",
+      "intro": "Für Wandernde, die sich auf unebenem Boden sicher fühlen. Auf den geöffneten Abschnitten des GR® 21 geht es nach Südwesten, mit wechselnden Blickwinkeln auf Porte d’Aval und Manneporte.",
+      "tip": "Wählen Sie nach Regen oder bei starkem Wind die Promenade oder die Runde im Ort. Kehren Sie an einer Sperrung oder bei fehlendem Abstand zur Kante um. Der Weg ist frei zugänglich und braucht keine Reservierung.",
+      "stops": [
+        [
+          "Oberer Weg an der Falaise d’Aval",
+          "15–25 Min. Aufstieg ab Promenade · 10–15 Min. · bei Trockenheit",
+          "Nehmen Sie nur den freigegebenen Aufstieg. Bleiben Sie auf dem markierten Weg und mindestens 5 m von der Abbruchkante entfernt. Zugang frei, sofern geöffnet."
+        ],
+        [
+          "Bereich der Manneporte",
+          "20–30 Min. zu Fuß · 10–15 Min. · bei Trockenheit",
+          "Sehen Sie den großen Bogen vom oberen Weg aus und blicken Sie zurück zur Felsnadel. Zugang frei, sofern geöffnet."
+        ],
+        [
+          "Bereich der Pointe de la Courtine",
+          "15–25 Min. zu Fuß · 10–15 Min. · bei guter Sicht",
+          "Blicken Sie vom freigegebenen Weg aus Richtung Antifer-Tal. Kehren Sie hier auf der oberen Route um und lassen Sie Zeit für den Abstieg. Zugang frei, sofern geöffnet."
+        ]
+      ]
+    },
+    {
+      "name": "Mit Kindern",
+      "duration": "2–3 Std. · zu Fuß · Aval bis Amont und zurück in den Ort",
+      "intro": "Beginnen Sie mit dem Blick von der Promenade und gehen Sie danach zu den Gartenskulpturen hinauf. Heben Sie sich den größeren Anstieg für Amont auf und kürzen Sie je nach Kondition der Kinder.",
+      "tip": "Tickets gibt es direkt beim Gartenbetreiber. Wenn der Gartenbesuch Ihren Zeitplan bestimmt, kaufen Sie vorab. Mit Kinderwagen folgen Sie der Avenue Damilaville und prüfen die Bedingungen im Garten. Bei starkem Wind bleiben Sie auf der unteren Promenade, sofern sie geöffnet ist.",
+      "stops": [
+        [
+          "Westende der Uferpromenade an der Aval-Seite",
+          "Start · 15–25 Min. · morgens",
+          "Suchen Sie gemeinsam von der Promenade aus den Felsbogen und die Nadel. Kostenloser Halt."
+        ],
+        [
+          "Gärten von Étretat",
+          "25–40 Min. zu Fuß über Ortskern und Damilaville · 60–75 Min. · zur Öffnung",
+          "Formschnitt und Skulpturen sind das Ziel des Aufstiegs. Der Eintritt ist kostenpflichtig. Es gilt der Kalender des Betreibers."
+        ],
+        [
+          "Kapelle Notre-Dame-de-la-Garde",
+          "2–5 Min. zu Fuß · 10–15 Min. · bei guter Sicht",
+          "Die Kapelle ist innen geschlossen. Sehen Sie sie kostenlos von außen im zugänglichen Bereich und gehen Sie über die Avenue Damilaville zurück."
+        ]
+      ]
+    },
+    {
+      "name": "Dörfer im Pays de Caux",
+      "duration": "1 Std. 45 bis 2 Std. 30 · Auto und kurze Fußwege · Aval bis Bruneval",
+      "intro": "Verbinden Sie den Blick auf Aval mit zwei ruhigen Stationen südlich von Étretat, einem alten Gerichtsplatz und einer Gedenkstätte. Die Rückfahrt ist in der Dauer enthalten.",
+      "tip": "Fahren Sie vor dem Mittagsverkehr los. Beide Dorfstationen sind kostenlos. Für eine Führung wenden Sie sich an den Gedenkverein. Die Ausstellung im Freien lässt sich selbstständig besuchen.",
+      "stops": [
+        [
+          "Westende der Uferpromenade an der Aval-Seite",
+          "Start · 10–15 Min. · morgens",
+          "Sehen Sie die Klippen kostenlos von der Promenade und gehen Sie durch den Ortskern zum Auto."
+        ],
+        [
+          "Banc de la Justice in Le Tilleul",
+          "10–15 Min. Fahrt ab Ortsmitte · 15–20 Min. · bei Tageslicht",
+          "Parken Sie auf einem zugelassenen Platz im Ort. Die alten Steinbänke unter dem Baum sehen Sie vom öffentlichen Bereich aus. Zugang frei."
+        ],
+        [
+          "Gedenkstätte Bruneval",
+          "10–20 Min. Fahrt · 25–40 Min. · bei Tageslicht",
+          "Fahren Sie weiter nach Süden zum Weiler Bruneval. Die frei zugängliche Ausstellung im Freien erzählt von der Operation Biting im Jahr 1942."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    [
+      "Die passende Zeit",
+      "Im Juli und August empfiehlt sich der Morgen für Parkplätze und Gärten. Im Frühling und Herbst sind ein trockenes Zeitfenster und ausreichend Tageslicht hilfreich. Nach Regen oder bei starken Böen eignet sich die Runde im Ort."
+    ],
+    [
+      "Tickets und Öffnungszeiten",
+      "Prüfen Sie die Zeiten für den Clos Lupin und die Gärten vor der Anfahrt. Kaufen Sie Gartentickets vorab, wenn es auf die Uhrzeit ankommt. Planen Sie die letzte Busverbindung zurück ein."
+    ],
+    [
+      "Dokumente und Kopien",
+      "Prüfen Sie die Einreiseregeln für Ihre Staatsangehörigkeit. Speichern Sie Tickets, Fahrpläne, Karten und Versicherungsdaten offline und bewahren Sie Kopien wichtiger Dokumente getrennt auf."
+    ],
+    [
+      "Anfahrt und Zahlung",
+      "Prüfen Sie den Nomad-Bus 509 ab Le Havre oder Fécamp. Ab Paris vergleichen Sie Zug und Bus über Le Havre oder Bréauté-Beuzeville. Nehmen Sie eine Bankkarte, etwas Bargeld, eine Offline-Karte und gegebenenfalls einen Adapter für Typ E/F mit."
+    ],
+    [
+      "Regeln vor Ort",
+      "Beachten Sie die Schilder und bleiben Sie an den betroffenen Hochflächen mindestens 5 m von der Abbruchkante entfernt. Gesperrte Höhlen, Tunnel und Felsfüße bleiben auch bei Ebbe tabu. Nehmen Sie Rücksicht auf Gottesdienste und Gedenkorte. Trinkgeld ist freiwillig. Notruf 112."
+    ]
+  ],
+  "faq": [
+    [
+      "Was kann ich in einer Stunde sehen?",
+      "Am Westende der Promenade sind Torbogen und Felsnadel sichtbar. Wenn das Wetter ruhig und der markierte Aufstieg offen ist, steigen Sie ein kurzes Stück hinauf und gehen auf demselben Weg zurück."
+    ],
+    [
+      "Welche Routen gehen ohne Auto?",
+      "Die Ortsrunde, die Klippenwanderung und die Familienrunde starten zu Fuß in Étretat. Prüfen Sie vor einer Busfahrt nach Antifer oder Bruneval die Hin- und Rückverbindung."
+    ],
+    [
+      "Darf ich bei Ebbe unten an den Klippen entlang?",
+      "Die örtlichen Sperrungen gelten auch bei Ebbe. Die drei Aussichtspunkte der Klippenroute erreichen Sie auf freigegebenen Wegen oben."
+    ],
+    [
+      "Welche Runde geht mit Kinderwagen?",
+      "Die Uferpromenade auf der Aval-Seite ist der einfachste Einstieg. Für die Gärten nehmen Sie die Avenue Damilaville und prüfen vorher die Bedingungen innerhalb der Anlage."
+    ]
+  ],
+  "sourceLabels": [
+    "Klippen und Zugangsregeln",
+    "Anreise nach Étretat",
+    "Öffnungszeiten des Clos Lupin",
+    "Zugang zur Kirche",
+    "Offizielle Antifer-Wanderroute",
+    "Offizieller Ticketverkauf der Gärten",
+    "Zugang zur Kapelle",
+    "Wege und Sehenswürdigkeiten in Le Tilleul",
+    "Gedenkstätte Bruneval",
+    "Markthalle am Place du Maréchal-Foch"
+  ]
+}
