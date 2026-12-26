@@ -1,5 +1,6 @@
 export const SITE_URL = "https://www.falaisedaval.com";
 export const GOOGLE_MAPS_URL = "https://maps.app.goo.gl/9PbnpZHawCuUewXF8";
+export const ITINERARY_PATH = "/carte-itineraires-falaise-daval";
 export const PLACE_NAME = "Falaise d'Aval";
 export const PLACE_CATEGORY = "Scenic spot";
 export const PLACE_LOCALITY = "Étretat";

@@ -1,3 +1,4 @@
+import { ItineraryLink } from "@/pages/ItineraryPage";
 import { MapConsent } from "@/components/ExternalServices";
 import { SafetyLink } from "@/pages/SafetyPage";
 /*
@@ -427,7 +428,10 @@ export default function Home({ targetSection }: HomeProps) {
                   <Badge variant="secondary" className="rounded-full">{t("以现场开放信息为准")}</Badge>
                 </div>
 
-                <div className="my-5"><SafetyLink /></div>
+                <div className="my-5 flex flex-wrap gap-2">
+                  <SafetyLink />
+                  <ItineraryLink />
+                </div>
                 <h1 className="mt-5 text-5xl sm:text-6xl leading-[0.95]">{content.heroTitle}</h1>
 
                 <p className="mt-4 max-w-xl text-lg text-muted-foreground">

@@ -1,3 +1,4 @@
+import { ItineraryLink } from "@/pages/ItineraryPage";
 import { SafetyLink } from "@/pages/SafetyPage";
 import { Link } from "wouter";
 import { useTranslation } from "react-i18next";
@@ -151,7 +152,7 @@ export default function SentierPage() {
         <div className="mt-6 grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <Badge variant="secondary" className="rounded-full">{content.kicker}</Badge>
-            <div className="my-5"><SafetyLink /></div>
+            <div className="my-5 flex flex-wrap gap-2"><SafetyLink /><ItineraryLink /></div>
                 <h1 className="mt-4 text-4xl sm:text-5xl leading-tight">{content.title}</h1>
             <p className="mt-4 max-w-2xl text-lg text-muted-foreground">{content.intro}</p>
 

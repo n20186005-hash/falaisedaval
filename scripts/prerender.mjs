@@ -24,7 +24,7 @@ try {
   return html;
  };
  const generated = [];
- const paths=['/','/photos','/sentier-panoramique-falaise-daval','/falaise-damont-ou-daval','/acces-securite-falaise-daval','/privacy-policy','/terms-of-service','/cookie-settings','/overview','/tips','/map','/reviews','/sources','/comparison'];
+ const paths=['/','/carte-itineraires-falaise-daval','/photos','/sentier-panoramique-falaise-daval','/falaise-damont-ou-daval','/acces-securite-falaise-daval','/privacy-policy','/terms-of-service','/cookie-settings','/overview','/tips','/map','/reviews','/sources','/comparison'];
  for(const [lang,prefix] of [['fr',''],['en','/en'],['de','/de'],['zh-Hant','/zh-hant']]) for(const path of paths){
   const {body,head}=await render(path,lang);
   const target=`dist${prefix}${path==='/'?'':path}`;
@@ -47,5 +47,5 @@ try {
   }
  }
  console.log(`Validated ${checked} local asset references in ${generated.length} HTML files`);
- console.log('Prerendered 56 localized pages (including 24 legacy section routes) and 404.html');
+ console.log(`Prerendered ${generated.length - 1} localized pages and 404.html`);
 }finally{await server.close();}
